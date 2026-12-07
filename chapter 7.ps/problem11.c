@@ -12,25 +12,25 @@ int main()
     int arr[x][y];
 
     // Taking input
-    for (int i = 0; i < x; i++)
+    for (int i = 1; i <= x; i++)
     {
-        for (int j = 0; j < y; j++)
+        for (int j = 1; j <= y; j++)
         {
             scanf("%d", &arr[i][j]);
         }
     }
 
     // Calculating column-wise sum
-    for (int j = 0; j < y; j++)
+    for (int j = 1; j <= y; j++)
     {
         int sum = 0;
 
-        for (int i = 0; i < x; i++)
+        for (int i = 1; i <= x; i++)
         {
             sum += arr[i][j];
         }
 
-        printf("Sum of column %d is %d\n", j + 1, sum);
+        printf("Sum of column %d is %d\n", j, sum);
     }
 
     return 0;
