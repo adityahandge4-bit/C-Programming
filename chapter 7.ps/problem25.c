@@ -12,7 +12,7 @@ int matrix_add(int matrix1[3][3],int matrix2[3][3]){
         
     }
 
-    printf("Matrix 3 is: ");
+    printf("Matrix 3 is: \n");
 
     for (int i = 0; i < 3; i++)
     {
