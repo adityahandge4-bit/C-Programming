@@ -1,0 +1,3 @@
+The details of the student are: 
+Aditya
+100
